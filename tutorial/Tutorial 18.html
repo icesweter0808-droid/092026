@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Result Calculator</title>
+<link rel=icon href=bird.jpg type=image/jpg>
+<meta name=viewport content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<h1 align=left><b>Results Calculator</b></h1>
+<h3><b>Enter your marks for each type</b></h3>
+<table border=5 cellpadding=8>
+<tr align=left>
+<th>Type</th>
+<th>Weight</th>
+<th>Marks</th>
+</tr>
+<tr align=left>
+<td>Assignment 1</td>
+<td>50%</td>
+<td><input type=text id=a1></td>
+</tr>
+<tr align=left>
+<td>Assignment 2</td>
+<td>50%</td>
+<td><input type=text id=a2></td>
+</tr>
+<tr align=left>
+<td colspan=2><b>Total Marks</b></td>
+<td id=totalCell></td>
+</tr>
+<tr align=left>
+<td colspan=2><b>Pass/Fail</b></td>
+<td id=statusCell></td>
+</tr>
+</table>
+<br>
+<button type=button onclick="calculateResult()">Calculate</button>
+<script>
+function calculateResult() {
+let mark1 = Number(document.getElementById("a1").value);
+let mark2 = Number(document.getElementById("a2").value);
+let total = (mark1 * 0.5) + (mark2 * 0.5);
+document.getElementById("totalCell").innerText = total;
+if (total >= 50) {
+document.getElementById("statusCell").innerHTML = "<font color=green>Pass</font>";
+} else {
+document.getElementById("statusCell").innerHTML = "<font color=red>Fail</font>";
+}
+}
+</script>
+</body>
+</html>

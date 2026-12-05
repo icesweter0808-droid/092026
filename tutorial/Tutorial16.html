@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz Lesson 16</title>
+<link rel="icon" href="Bird.jpg" type="image/jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+table {
+font-family: Times New Roman;
+background-color: white;
+font-size: 16pt;
+width: 100%;
+max-width: 900px;
+border: 2px solid black;
+margin-bottom: 30px;
+}
+caption {
+text-align: center;
+font-weight: bold;
+font-size: 20pt;
+height: 50px;
+}
+th, td {
+padding: 15px;
+vertical-align: top;
+}
+td.title {
+font-weight: bold;
+font-size: large;
+background-color: white;
+color: black;
+border: none;
+}
+.blue-title {
+color: blue;
+text-decoration: underline;
+}
+.inner-table {
+width: 100%;
+border: none;
+}
+.inner-table td {
+padding: 12px 5px;
+border: none;
+vertical-align: middle;
+}
+.inner-table input {
+width: 100%;
+padding: 5px;
+font-size: 12pt;
+}
+.error-text {
+color: red;
+font-size: 14pt;
+display: block;
+}
+textarea {
+width: 100%;
+height: 80px;
+font-size: 12pt;
+padding: 5px;
+}
+</style>
+<script>
+function validateForm() {
+let studentID = document.MyFirstForm.studentID.value;
+let studentName = document.MyFirstForm.studentName.value;
+let email = document.MyFirstForm.email.value;
+let icNo = document.MyFirstForm.icNo.value;
+let course = document.MyFirstForm.course.value;
+let dob = document.MyFirstForm.dob.value;
+
+if (studentID == "") {
+alert("Please provide your Student ID!");
+return false;
+}
+if (studentName == "") {
+alert("Please provide your Student Name!");
+return false;
+}
+if (email == "") {
+alert("Please provide your Email Address!");
+return false;
+}
+if (icNo == "") {
+alert("Please provide your IC No!");
+return false;
+}
+if (course == "") {
+alert("Please provide your Course!");
+return false;
+}
+if (dob == "") {
+alert("Please provide your Date of Birth!");
+return false;
+}
+
+if (document.MyFirstForm.grasped[0].checked == false && document.MyFirstForm.grasped[1].checked == false) {
+alert("Please answer Question 1!");
+return false;
+}
+if (document.MyFirstForm.createWeb[0].checked == false && document.MyFirstForm.createWeb[1].checked == false) {
+alert("Please answer Question 2!");
+return false;
+}
+if (document.MyFirstForm.learned[0].checked == false && document.MyFirstForm.learned[1].checked == false && document.MyFirstForm.learned[2].checked == false && document.MyFirstForm.learned[3].checked == false) {
+alert("Please answer Question 3!");
+return false;
+}
+
+return true;
+}
+</script>
+</head>
+<body topmargin="50">
+<center>
+<form name="MyFirstForm" onsubmit="return validateForm()">
+<caption><b><font size="6">DCS3003 Website Design Course Survey:</font></b></caption>
+
+<!-- DETAILS BOX -->
+<table border="0">
+<tr>
+<td colspan="2" class="title">
+<span class="blue-title">Personal Details</span>
+</td>
+</tr>
+<tr>
+<td colspan="2">
+<table class="inner-table" border="0">
+<tr>
+<td width="15%">Student ID:</td>
+<td width="30%"><input type="text" name="studentID"></td>
+<td width="15%">Student Name:</td>
+<td width="35%"><input type="text" name="studentName"></td>
+</tr>
+<tr>
+<td>Email Address:</td>
+<td><input type="text" name="email"></td>
+<td>IC No:</td>
+<td><input type="text" name="icNo"></td>
+</tr>
+<tr>
+<td>Course:</td>
+<td><input type="text" name="course"></td>
+<td>DOB:</td>
+<td><input type="text" name="dob" placeholder="DD/MM/YYYY"></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<!-- QUESTION BOX -->
+<table border=0>
+<tr>
+<td class="title">
+<span class="blue-title">Questions</span>
+<span class="error-text">Please answer all the questions below:</span>
+</td>
+</tr>
+<tr>
+<td>
+<table class=inner-table border=0>
+<tr>
+<td>1) Have you grasped the content of Website Design so far?</td>
+<td>
+<input type="radio" name="grasped" value="Male" > Yes
+<input type="radio" name="grasped" value="Female"> No
+</td>
+</tr>
+<tr>
+<td>2) Can you now create a simple but interactive website?</td>
+<td align>
+<input type="radio" name="createWeb" value="Male"> Yes
+<input type="radio" name="createWeb" value="Female"> No
+</td>
+</tr>
+<tr>
+<td>3) What have you learned so far?</td>
+<td>
+<input type="radio" name="learned" value="Knowledge"> Knowledge<br>
+<input type="radio" name="learned" value="Practical"> Practical skills<br>
+<input type="radio" name="learned" value="Problem Solving"> Problem solving<br>
+<input type="radio" name="learned" value="Self-exploration"> Self-exploration skills
+</td>
+</tr>
+<tr>
+<td colspan="2">4) Wish items / Suggestion:</td>
+</tr>
+<tr>
+<td colspan="2">
+<textarea name="suggestion" rows="4" cols="30"></textarea>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<!-- BUTTONS BELOW THE BOXES -->
+<table border="0" style="border: none; max-width: 900px; margin-bottom: 0px;">
+<tr align=center>
+<td align="right" style="padding: 0px;">
+<input type="reset" value="Reset" style="font-family: Times New Roman; font-size: 16pt; padding: 10px 30px;">
+</td>
+<td align="left" style="padding: 0px;">
+<input type="submit" value="Submit" style="font-family: Times New Roman; font-size: 16pt; padding: 10px 30px;">
+</td>
+</tr>
+</table>
+
+</form>
+</center>
+</body>
+</html>

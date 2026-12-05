@@ -1,0 +1,81 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>Tutorial 21</title>
+<link rel=icon href=bird.jpg type=image/jpg>
+<meta name=viewport content=width=device-width, initial-scale=1.0>
+<link rel=stylesheet type=text/css href=Tutorial21.css>
+</head>
+<body>
+
+<header>
+<h1>Welcome to City Public Library</h1>
+<p>Your Community Hub for Knowledge, Learning, and Discovery</p>
+</header>
+
+<nav>
+<a href="#about">About Us</a>
+<a href="#search">Book Search</a>
+<a href="#facilities">Facilities</a>
+<a href="#membership">Membership</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<section id="search">
+<h2>Search Library Catalog</h2>
+<form onsubmit="searchBook(event)">
+<label for="bookQuery">Search by Book Title or Author:</label><br>
+<input type="text" id="bookQuery" name="bookQuery" placeholder="e.g. Harry Potter or J.K. Rowling">
+<button type="submit">Search</button>
+</form>
+<p id="searchResult"></p>
+</section>
+
+<section id="about">
+<h2>About Our Library</h2>
+<p>Established in 1995, the City Public Library provides free access to books, digital media, and educational programs for all residents.</p>
+</section>
+
+<section id="facilities">
+<h2>Facilities & Services</h2>
+<ul>
+<li><strong>Quiet Reading Zones:</strong> Comfortable seating areas for uninterrupted reading and study.</li>
+<li><strong>Computer & Free Wi-Fi Lab:</strong> High-speed internet access and printing services.</li>
+<li><strong>Children's Corner:</strong> Storybooks, educational games, and weekend storytelling sessions.</li>
+<li><strong>Discussion Rooms:</strong> Bookable rooms for group study and community meetings.</li>
+</ul>
+</section>
+
+<section id="membership">
+<h2>Membership Registration</h2>
+<p>Library membership is free for all local citizens. Register below to start borrowing books today!</p>
+<form id="memberForm" onsubmit="return validateForm()">
+<label for="fullName">Full Name:</label><br>
+<input type="text" id="fullName" name="fullName" placeholder="Enter your full name"><br>
+<label for="email">Email Address:</label><br>
+<input type="text" id="email" name="email" placeholder="example@email.com"><br>
+<label for="phone">Contact Number:</label><br>
+<input type="text" id="phone" name="phone" placeholder="e.g. 0123456789"><br>
+<button type="submit">Register Membership</button>
+</form>
+</section>
+
+<section id="contact" class="no-border">
+<h2>Contact Details</h2>
+<p><strong>Address:</strong> 123 Library Street, Town Center</p>
+<p><strong>Phone:</strong> 03-1234 5678</p>
+<p><strong>Email:</strong> info@citypubliclibrary.org</p>
+<p><strong>Opening Hours:</strong> Monday - Saturday, 9:00 AM - 6:00 PM</p>
+</section>
+
+</div>
+
+<footer>
+<p>&copy; 2026 City Public Library. All Rights Reserved.</p>
+</footer>
+
+<script src="Tutorial21.js"></script>
+</body>
+</html>
